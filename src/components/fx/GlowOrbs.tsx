@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 
 const orbs = [
   { cls: '-left-[20vmax] -top-[15vmax] h-[60vmax] w-[60vmax]', color: 'rgba(175,97,44,.30)', speed: -120, delay: '0s' },
-  { cls: '-right-[25vmax] top-[40vh] h-[55vmax] w-[55vmax]', color: 'rgba(212,175,55,.14)', speed: -260, delay: '-4s' },
+  { cls: '-right-[25vmax] top-[40vh] h-[55vmax] w-[55vmax]', color: 'rgba(184,146,58,.14)', speed: -260, delay: '-4s' },
   { cls: 'left-[10vw] top-[110vh] h-[50vmax] w-[50vmax]', color: 'rgba(226,140,60,.16)', speed: -180, delay: '-7s' },
 ]
 

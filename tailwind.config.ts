@@ -28,14 +28,14 @@ const config: Config = {
       backgroundImage: { 'gold-gradient': 'var(--gold-gradient)' },
       boxShadow: {
         soft: '0 24px 60px -24px rgba(0,0,0,.8)',
-        gold: '0 10px 30px -10px rgba(212,175,55,.45)',
+        gold: '0 10px 30px -10px rgba(184,146,58,.45)',
       },
       borderRadius: { xl2: '1.25rem' },
       keyframes: {
         floatY: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
         orb: { '0%,100%': { opacity: '.55', transform: 'scale(1)' }, '50%': { opacity: '1', transform: 'scale(1.12)' } },
         marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
-        pulseGlow: { '0%,100%': { boxShadow: '0 0 0 0 rgba(212,175,55,.0)' }, '50%': { boxShadow: '0 0 18px 2px rgba(212,175,55,.28)' } },
+        pulseGlow: { '0%,100%': { boxShadow: '0 0 0 0 rgba(184,146,58,.0)' }, '50%': { boxShadow: '0 0 18px 2px rgba(184,146,58,.28)' } },
         ring: { '0%': { transform: 'scale(1)', opacity: '.6' }, '100%': { transform: 'scale(2)', opacity: '0' } },
         textShimmer: { '0%': { backgroundPosition: '120% 0' }, '100%': { backgroundPosition: '-120% 0' } },
       },
